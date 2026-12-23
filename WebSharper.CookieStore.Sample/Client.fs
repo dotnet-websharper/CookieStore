@@ -34,7 +34,7 @@ module Client =
                         CookieStoreSetOptions(
                             nameInput.Value,
                             valueInput.Value,
-                            Expires = float (Date.Now() + 86400 * 1000)
+                            Expires = float (Date.Now()) + 86400. * 1000.
                         )
                     )
                 statusMessage := $"Cookie Set: {nameInput.Value}={valueInput.Value}"
