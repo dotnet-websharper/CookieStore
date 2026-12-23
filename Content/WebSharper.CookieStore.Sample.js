@@ -73,7 +73,7 @@ function setCookie(){
   return new Promise((_1) => {
     _1(new Promise((_2) => {
       let r;
-      _2(cookieStore().set((r={name:nameInput().Get(), value:valueInput().Get()},r.expires=Date.now()+Math.imul(86400, 1000)|0,r)).then(() => {
+      _2(cookieStore().set((r={name:nameInput().Get(), value:valueInput().Get()},r.expires=Date.now()+86400*1000,r)).then(() => {
         statusMessage().Set("Cookie Set: "+nameInput().Get()+"="+valueInput().Get());
         return Promise.resolve(void 0);
       }));
